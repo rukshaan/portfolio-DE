@@ -1,0 +1,104 @@
+{
+    "navbar": {
+        "home": "Home",
+        "about": "About Me",
+        "services": "Services",
+        "portfolio": "Portfolio",
+        "contact": "Contact",
+        "connect": "Connect With Me"
+    },
+    "hero": {
+        "title_span": "Jeyarajah Rukshan,",
+        "title_rest": "Data Engineer Based In Sri Lanka",
+        "description": "I am a Data Engineer from, Jaffna Sri Lanka. I am searching for a Job.",
+        "connect": "Connect Me",
+        "resume": "MyResume"
+    },
+    "about": {
+        "title": "About Me",
+        "para1": "I am a skilled Data Engineer with a strong background in designing and building scalable data pipelines. My expertise lies in transforming raw data into actionable insights, ensuring data reliability, and optimizing data architecture for performance and efficiency.",
+        "para2": "My passion for Data Engineering drives me to solve complex data challenges, from constructing efficient ETL processes to managing large-scale data warehouses. I am committed to leveraging the latest technologies to deliver robust data solutions that empower business decision-making.",
+        "experience": "Years of Experience",
+        "projects": "Projects Completed",
+        "clients": "Happy Clients"
+    },
+    "services": {
+        "title": "Services",
+        "readmore": "Read More",
+        "items": [
+            {
+                "name": "Data Pipeline Construction",
+                "desc": "Designing and building robust, scalable data pipelines to ingest, process, and move data efficiently across diverse systems."
+            },
+            {
+                "name": "ETL/ELT Processes",
+                "desc": "Developing and managing Extract, Transform, Load (ETL) and ELT workflows to ensure high-quality data availability for analysis."
+            },
+            {
+                "name": "Data Warehousing",
+                "desc": "Architecting and optimizing data warehouses to store large volumes of structured and unstructured data for reporting and analytics."
+            },
+            {
+                "name": "Database Optimization",
+                "desc": "Tuning database performance, designing schemas, and managing database health to ensure fast and reliable data access."
+            },
+            {
+                "name": "Cloud Data Solutions",
+                "desc": "Implementing and managing data infrastructure on cloud platforms like AWS, Azure, or GCP to ensure scalability and security."
+            },
+            {
+                "name": "Data API Development",
+                "desc": "Building secure and efficient APIs to expose data to applications, enabling seamless integration and data consumption."
+            }
+        ]
+    },
+    "mywork": {
+        "title": "MyWork",
+        "showmore": "Show More",
+        "items": [
+            {
+                "name": "Web design"
+            },
+            {
+                "name": "Web design"
+            },
+            {
+                "name": "Web design"
+            },
+            {
+                "name": "Web design"
+            },
+            {
+                "name": "Web design"
+            },
+            {
+                "name": "Web design"
+            }
+        ]
+    },
+    "contact": {
+        "title": "Get In Touch",
+        "lets_talk": "Lets' Talk",
+        "desc": "I am currently available to take on new project, So feel free a message about anything that you want me to work on. You can Contact anytime.",
+        "labels": {
+            "name": "Your Name :",
+            "email": "Your Email :",
+            "message": "Your Message :"
+        },
+        "placeholders": {
+            "name": "Enter your name here",
+            "email": "Mail@gmail.com",
+            "message": "Enter Your Messages here"
+        },
+        "submit": "Submit Now"
+    },
+    "footer": {
+        "desc": "I am a Data Engineer from, SriLanka with 1+ years of experiance in Data Engineering.",
+        "email_placeholder": "Enter Your Email",
+        "subscribe": "Subscribe",
+        "copyright": "@2026 Jeyarajah Rukshan. All rights reserved.",
+        "terms": "Term Of Services",
+        "privacy": "Privacy Policy",
+        "connect": "Connect with Me"
+    }
+}
